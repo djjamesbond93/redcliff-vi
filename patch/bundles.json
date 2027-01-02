@@ -1,0 +1,1150 @@
+{
+ "viet": "1.3.2",
+ "game": "7185",
+ "bundles": [
+  {
+   "name": "configs.zip",
+   "parts": [
+    {
+     "name": "configs.zip.001",
+     "size": 20539404
+    }
+   ],
+   "files": [
+    {
+     "path": "element\\configs.pck",
+     "sha256": "3c1d69c370255fe99afe1e63c59998b0491dd62ee7d403fbfc91333ceeac51a2"
+    }
+   ]
+  },
+  {
+   "name": "interfaces.zip",
+   "parts": [
+    {
+     "name": "interfaces.zip.001",
+     "size": 8980484
+    }
+   ],
+   "files": [
+    {
+     "path": "element\\interfaces.pck",
+     "sha256": "ffab44df712f5152efd32c68f5d1c14672bacf06b3fba935283e71d25e2e9d08"
+    }
+   ]
+  },
+  {
+   "name": "script.zip",
+   "parts": [
+    {
+     "name": "script.zip.001",
+     "size": 3686270
+    }
+   ],
+   "files": [
+    {
+     "path": "element\\script.pck",
+     "sha256": "ccaf954470f06e9309c3965eac8de3e9eee534760b6d69d8fddcaea8d4abf3a0"
+    }
+   ]
+  },
+  {
+   "name": "surfaces-ban-do-b.zip",
+   "parts": [
+    {
+     "name": "surfaces-ban-do-b.zip.001",
+     "size": 19206194
+    }
+   ],
+   "files": [
+    {
+     "path": "merge\\surfaces-ban-do-b.xbp",
+     "sha256": "db4807d3282bca1f9a63b810804a75a390360154e5b1c6da18f51559e43b6fcd"
+    }
+   ]
+  },
+  {
+   "name": "surfaces-ban-do-z.zip",
+   "parts": [
+    {
+     "name": "surfaces-ban-do-z.zip.001",
+     "size": 18602532
+    }
+   ],
+   "files": [
+    {
+     "path": "merge\\surfaces-ban-do-z.xbp",
+     "sha256": "c4da059fe13476464e1e56659dec8cca9fff4e4f9c4a1b8ebf34cc1c47218467"
+    }
+   ]
+  },
+  {
+   "name": "surfaces-ban-do-khac.zip",
+   "parts": [
+    {
+     "name": "surfaces-ban-do-khac.zip.001",
+     "size": 14711302
+    }
+   ],
+   "files": [
+    {
+     "path": "merge\\surfaces-ban-do-khac.xbp",
+     "sha256": "dad79510046b13245de56b36576d6bc09eee0e37d61f2484641a6561083af0bd"
+    }
+   ]
+  },
+  {
+   "name": "surfaces-giao-dien.zip",
+   "parts": [
+    {
+     "name": "surfaces-giao-dien.zip.001",
+     "size": 5946707
+    }
+   ],
+   "files": [
+    {
+     "path": "merge\\surfaces-giao-dien.xbp",
+     "sha256": "a26cc8bbb5149165569081bf0aaee5b6ea139541f88abb4f9ccec1866c2af178"
+    }
+   ]
+  },
+  {
+   "name": "font.zip",
+   "parts": [
+    {
+     "name": "font.zip.001",
+     "size": 9766152
+    }
+   ],
+   "files": [
+    {
+     "path": "element\\font\\fzl2jw.ttf",
+     "sha256": "9d5ade5a4da09eed8ba08b5edc7c76b6733ab507124e366cadd3bd285520f672"
+    },
+    {
+     "path": "element\\font\\fzlbjw.ttf",
+     "sha256": "f0304cbfdb2a131d9671cb31a9e8e411d2c3494191e346e728055bc8b7a1240a"
+    },
+    {
+     "path": "element\\font\\fzxh1jw.ttf",
+     "sha256": "60675a2b694242f427e908cc76ed61c09f4c429cdb1a96f90de4722a0a333a2b"
+    }
+   ]
+  },
+  {
+   "name": "launcher.zip",
+   "parts": [
+    {
+     "name": "launcher.zip.001",
+     "size": 3729142
+    }
+   ],
+   "files": [
+    {
+     "path": "launcher\\stringtab.txt",
+     "sha256": "5db08bc3959b163be445ecf04dccab480853e84afd99cc0fb8bd28436e1ac548"
+    },
+    {
+     "path": "patcher\\stringtab.txt",
+     "sha256": "f37044b97f46b99189b545713d3037e5ec51be29fde325eb1659bf521c8de654"
+    },
+    {
+     "path": "element\\info\\1.txt",
+     "sha256": "ec2bdba4bf5be6d123a508958428f7e14e3973a8086a411fd4c835d0fe68fbfb"
+    },
+    {
+     "path": "element\\info\\2.txt",
+     "sha256": "d7827233cd447d9fb1a8b5f7647f2c727214eac1c89c15609c6315046c24f6a4"
+    },
+    {
+     "path": "element\\info\\3.txt",
+     "sha256": "26f0c44a55296ceb9f2be260671ffcad317937b5261bb2d6201e2bbcc0ee26a9"
+    },
+    {
+     "path": "element\\info\\4.txt",
+     "sha256": "7e9cb979105fe5fd5748f9a94864f5d061587dbabeada6808b15cd8f212f351d"
+    },
+    {
+     "path": "element\\info\\5.txt",
+     "sha256": "936f2e9ba66d3d97185a168b0f6ab58c09c74dac6d2dfb75a8fad2be6bb1e83d"
+    },
+    {
+     "path": "patcher\\server\\updateserver.txt",
+     "sha256": "8061d6c9e40f052abd5ba3d9e6e309ae70ad3a4288d3abda94a616e59daa72a2"
+    },
+    {
+     "path": "patcher\\skin\\mainuni.xml",
+     "sha256": "772a3c1712b4dcc38cb133d77c4c92dae531c281096aa75905fed4cae5ca6a46"
+    },
+    {
+     "path": "wmgplaunch\\config\\config.ini",
+     "sha256": "9cd54e5f2f2e5b822ca21c4d6f2fdb51bf18c0fa6ef04ec9fde051f78db3e0fd"
+    },
+    {
+     "path": "wmgplaunch\\i18n\\login_zh_CN.qm",
+     "sha256": "4bfdba170d067fc42a9a48f83c917194ea3284e120168faeb63b0d437fa84caf"
+    },
+    {
+     "path": "wmgplaunch\\i18n\\wmgl_zh_CN.qm",
+     "sha256": "0219af4dd60440223090dacebf65c5a0c3fa194aebe8227583872caa7c13270c"
+    },
+    {
+     "path": "wmgplaunch\\ResData\\12.dat",
+     "sha256": "0a1a57dc0da4f689c151bb90b56fc833228acb6742b39d83a15b5e6f4e79c229"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-begin-bg.bmp",
+     "sha256": "c7dc2eba3bb296536e4919175e498f18ec135cfd71d5ce984f78379f0316fe86"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-begin-clicked.bmp",
+     "sha256": "3efda3ee1ea2933ce597da08b3184814c52a114549183fbb1b2f1b0c5d5ca213"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-begin-disabled.bmp",
+     "sha256": "8c3be34f0c806204e8c7036bea6c3dba448af581f08d19d9be0a953fc3f12161"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-begin-focused.bmp",
+     "sha256": "f188b59966db7fd3366c12ef15e0333529a8815ceefc4ff7aa48acfe50666f30"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-bg.bmp",
+     "sha256": "c2dd500dadaf2240fa92af50351ad8ba64c5a9df0bfc14770064153cf5730517"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-clicked.bmp",
+     "sha256": "5e2cf418fe2f3d8d7c872de2c8168adce1ef5766caf8899ddebc98a9f741053c"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-disabled.bmp",
+     "sha256": "a7634d1f3a19af599ef787defa714e8db065b6266e93f592c98c55f0b428af8f"
+    },
+    {
+     "path": "patcher\\skin\\image\\button-focused.bmp",
+     "sha256": "12bf2f629541125a3eb6194990eb0237a78ff9d23b5499c84cf541a5c97366a3"
+    },
+    {
+     "path": "patcher\\skin\\image\\button1-bg.bmp",
+     "sha256": "e246e94c278a291741e0361b3145b490f05c67c3cfdfd2f63df300beb5f15ed6"
+    },
+    {
+     "path": "patcher\\skin\\image\\button1-clicked.bmp",
+     "sha256": "399815b98b544d98bd1dd2bcd9e087d5815d6656fc3c1e46a447e70ea7fceac4"
+    },
+    {
+     "path": "patcher\\skin\\image\\button1-disabled.bmp",
+     "sha256": "925be28dcdcddae6e1a11a617b7f3a175038724dd6bdae00c32b8caae751d2ce"
+    },
+    {
+     "path": "patcher\\skin\\image\\button1-focused.bmp",
+     "sha256": "b5a0d71fe3420e1ad05cfa5504cf6024f1fb6420f60ccfa0295b82313c9fee26"
+    },
+    {
+     "path": "patcher\\skin\\image\\button2-bg.bmp",
+     "sha256": "161d537370ce78d6817f8903cfd531c59c57dd0d0e0ccf9880d4017d7f76e3ad"
+    },
+    {
+     "path": "patcher\\skin\\image\\button2-clicked.bmp",
+     "sha256": "1ff8830f5a91f4428f6a7102e8acf871cabbfc4c7428a1ff911e5149fed9dd98"
+    },
+    {
+     "path": "patcher\\skin\\image\\button2-disabled.bmp",
+     "sha256": "1cc75b72b6cc116f6222fb3883ae80c45fe4aa15b8ae0fa3dddb1d600b5b8208"
+    },
+    {
+     "path": "patcher\\skin\\image\\button2-focused.bmp",
+     "sha256": "0ea714b65b075fc4e7f5d37258afef89592729ebafcf269beabe3bfc4473dc2f"
+    },
+    {
+     "path": "patcher\\skin\\image\\button3-bg.bmp",
+     "sha256": "be448351dd362228b6a2b57eac237411123ca92c972aa3cbe5e4e2f1cbe61a5b"
+    },
+    {
+     "path": "patcher\\skin\\image\\button3-clicked.bmp",
+     "sha256": "a6e03c0c709d7c040b77d839062589aa4521dd67d3eef56f4ae300612e3265b1"
+    },
+    {
+     "path": "patcher\\skin\\image\\button3-disabled.bmp",
+     "sha256": "4571afb3e715fa08a2450a5960a16aa0a6e6d73a7bcfb5834a678a807d2ee2f1"
+    },
+    {
+     "path": "patcher\\skin\\image\\button3-focused.bmp",
+     "sha256": "5504f2b22cda2567922345151d71b735012add425fd95aea034afc669084a30c"
+    },
+    {
+     "path": "patcher\\skin\\image\\button4-bg.bmp",
+     "sha256": "35684d08cc3a628161030b1dc6db5a6d2ebbaaf6cc514b3cb8e645ed0bdd5f33"
+    },
+    {
+     "path": "patcher\\skin\\image\\button4-clicked.bmp",
+     "sha256": "b4e9cca5e2cc2459698a54b7bbc1ee4048490a4c2c522922386f87127540b575"
+    },
+    {
+     "path": "patcher\\skin\\image\\button4-disabled.bmp",
+     "sha256": "b94b985c256ebee70a93c768dacbe0b07a870818d43506245e7e1f2100e897e2"
+    },
+    {
+     "path": "patcher\\skin\\image\\button4-focused.bmp",
+     "sha256": "c22262f9e21dba8b95ecbe550d69a0b663b4406fcac5286636886eac53f04b60"
+    },
+    {
+     "path": "patcher\\skin\\image\\button5-bg.bmp",
+     "sha256": "4b4049b56a96cc33a37097e6cf82e7e4bfa12d93f9a0786f888843aa0cf0428f"
+    },
+    {
+     "path": "patcher\\skin\\image\\button5-clicked.bmp",
+     "sha256": "b3ccd585415c06b1d03b07234f1bd0d87b801a320b6c4b330e2fb415bd28a17a"
+    },
+    {
+     "path": "patcher\\skin\\image\\button5-disabled.bmp",
+     "sha256": "fa0747babdc3a1c5b12d7dc2af47ce68a2a9e17722d9aaaa239cfe16aea075ed"
+    },
+    {
+     "path": "patcher\\skin\\image\\button5-focused.bmp",
+     "sha256": "f91ead91616e998044228bbc98978018015eeb03640daa3dbb14ddb5561dc0aa"
+    },
+    {
+     "path": "patcher\\skin\\image\\main-bg.bmp",
+     "sha256": "d6834f513e0be26464fe170f9485a7ae67bd8c10029f9ad1c89eb39802f5f0ea"
+    },
+    {
+     "path": "wmgplaunch\\GamePlugin\\12\\SW_12.dll",
+     "sha256": "1e3e797f53419cc970778959d0b58be94213d1103fc99eb81bc42aba90854ced"
+    },
+    {
+     "path": "wmgplaunch\\config\\game\\zh_cn\\game_12.cfg",
+     "sha256": "64edc969dc6acba48d99a931bb186d6db690e6070bdda718547fb3fccf58a906"
+    }
+   ]
+  },
+  {
+   "name": "data.zip",
+   "parts": [
+    {
+     "name": "data.zip.001",
+     "size": 11788581
+    }
+   ],
+   "files": [
+    {
+     "path": "element\\data\\elements.data",
+     "sha256": "5f5a52a829beeccd65833b7f4fdbfe35ca3a0d94f9ee1f8ebec50d4e6fbf04f3"
+    },
+    {
+     "path": "element\\data\\gshop.data",
+     "sha256": "0d4761b7c2cd36bb101de06f15511f3c777c24fa8509ab0f78d13a90fff2d759"
+    },
+    {
+     "path": "element\\data\\tasks.data",
+     "sha256": "2b972b1249845eb59a62c49818601e45a21be6d8da6cbcd5d12469cfda9aa3bd"
+    },
+    {
+     "path": "element\\data\\tasks.data1",
+     "sha256": "aea3aaf301df6a1d916087bce2f512d71cb532c1525403c5a5bfec393a0d5413"
+    },
+    {
+     "path": "element\\data\\tasks.data10",
+     "sha256": "54ff8db3df66343e6e6732aa69031cc0411b3c049047cd3fe3350c14925eab64"
+    },
+    {
+     "path": "element\\data\\tasks.data100",
+     "sha256": "ccb8a193b19b48a6a53997373211adf0ab1d34fabfe7fefc212d8a5cbf0d4841"
+    },
+    {
+     "path": "element\\data\\tasks.data101",
+     "sha256": "b163ba6220ad691131dd344d69e222a5e15ba639fa7422b2c9daf72a473a9dce"
+    },
+    {
+     "path": "element\\data\\tasks.data102",
+     "sha256": "11671916cc083b21f514c3e2534269383308014127d777541b2bb00c2c1ba2a1"
+    },
+    {
+     "path": "element\\data\\tasks.data103",
+     "sha256": "7b03b33439882780c5dec4f5654706da3bbeb1664a7a1e22f30e21307b66cb59"
+    },
+    {
+     "path": "element\\data\\tasks.data104",
+     "sha256": "c14d8f715264f7c749aa58f6ec5c561316b974a670daeecb7cddf5a996432e9b"
+    },
+    {
+     "path": "element\\data\\tasks.data105",
+     "sha256": "fc66c2de7b1209ff696d2db5ef0ab7efa8699c55cadc336f4864cdca3e67091b"
+    },
+    {
+     "path": "element\\data\\tasks.data106",
+     "sha256": "b124da3847fe3a8b86f58c10b4a1bd5c06c13352de03b950808030fcf9be5cf8"
+    },
+    {
+     "path": "element\\data\\tasks.data107",
+     "sha256": "9e75aa897c67078ec6d66440bdf334f9459a970c153501c868ed39417ed7db1d"
+    },
+    {
+     "path": "element\\data\\tasks.data108",
+     "sha256": "2435e4610d35f926096376dd520f52ec799bf107418a35a52964b31f5a1c0c5c"
+    },
+    {
+     "path": "element\\data\\tasks.data109",
+     "sha256": "b0ade3aeae2f0f5225fdf1697fd0e43ea2f0bdc05a13613786bcbe2677b6985c"
+    },
+    {
+     "path": "element\\data\\tasks.data11",
+     "sha256": "3ee0008c1db175a892ea4496aabafb5e8f2d1683eaf16dac6d9c1ec79ce6aba8"
+    },
+    {
+     "path": "element\\data\\tasks.data110",
+     "sha256": "80211fe76c336536577c22e21037495b99bf3a923fed7aa4090c28e156cf73c1"
+    },
+    {
+     "path": "element\\data\\tasks.data12",
+     "sha256": "9bdff6f2d561d6b32bb234ac8e2d56b74b42410f80b328ffbb12cc1d3515412e"
+    },
+    {
+     "path": "element\\data\\tasks.data13",
+     "sha256": "dfc9e4590cdc3ada564c6817a20587d38462c3a7adc15703caefc325f9c8bb98"
+    },
+    {
+     "path": "element\\data\\tasks.data14",
+     "sha256": "91324e226ef812db76698ad078e9baab36c0b7fcc743e3cff98b22d7d88536eb"
+    },
+    {
+     "path": "element\\data\\tasks.data15",
+     "sha256": "6a9fbe9ff2b79daf7644fe4e81cf889545ee8ebb791f2fbe2e6bcd116aecb1af"
+    },
+    {
+     "path": "element\\data\\tasks.data16",
+     "sha256": "1a43eeb2df21d7f89da8c6a72524f4e72e061e6e26347b03ce718c3270a4e68d"
+    },
+    {
+     "path": "element\\data\\tasks.data17",
+     "sha256": "4e5031452c48da0173b71da1b075cfcf212038989391022d0db3f9fab95d0c7a"
+    },
+    {
+     "path": "element\\data\\tasks.data18",
+     "sha256": "3b7c1083913d33a17a2de46521bd3f1dc0cae85ba6c907fb861fc7a123f88d97"
+    },
+    {
+     "path": "element\\data\\tasks.data19",
+     "sha256": "56b0d06af62b08b8f604d5efc01fe1e9f84a8a3382f9a307ff7f6775a1e9e55c"
+    },
+    {
+     "path": "element\\data\\tasks.data2",
+     "sha256": "64034919b73184821ea3229302c892a487e67664a4fa30ce0f262910da87656e"
+    },
+    {
+     "path": "element\\data\\tasks.data20",
+     "sha256": "2ecb4a580b674767cc938df3aefc8011520580b1fbe610df24b4426b05b765a3"
+    },
+    {
+     "path": "element\\data\\tasks.data21",
+     "sha256": "4aa294f3935f714bbda51785a58a9f40547fcfbeaa974de1d2e51525028c9ebc"
+    },
+    {
+     "path": "element\\data\\tasks.data22",
+     "sha256": "cd2729d993e453e1dbd5c2d677e7ef8aa711e963e6d80a43b6529e4681ad677f"
+    },
+    {
+     "path": "element\\data\\tasks.data23",
+     "sha256": "014aa493898e9295a4c1dde3a016b4144972f4343e7d519ab48b18716c44ad69"
+    },
+    {
+     "path": "element\\data\\tasks.data24",
+     "sha256": "9cc23fa71dc74f90fccb14d6f446708763658e78ffb9371de363fb7d07f7f7f5"
+    },
+    {
+     "path": "element\\data\\tasks.data25",
+     "sha256": "6aafab0c3685a7ca4a7adc80fa496f3b42e17fd44138d79747c5d4e17a165208"
+    },
+    {
+     "path": "element\\data\\tasks.data26",
+     "sha256": "e578797988d78a781c2b5aba20b6df9e0fc5375b08c438c587042e1a2602dbfd"
+    },
+    {
+     "path": "element\\data\\tasks.data27",
+     "sha256": "9b00bd948946ca5ca1b26e72fc3e67ac0d2c6b4280fcea5cab7bc32fc2afe7e8"
+    },
+    {
+     "path": "element\\data\\tasks.data28",
+     "sha256": "7a3f1a0ba848a7cd88e8bc84055d7dcc3159d3408d7257cf206cb9e3ea406fc2"
+    },
+    {
+     "path": "element\\data\\tasks.data29",
+     "sha256": "4f0b2b531a41b035de41359856974c01ba22d39c6375328ed77ef9d37311cc0a"
+    },
+    {
+     "path": "element\\data\\tasks.data3",
+     "sha256": "618609cc3692742d029c9d946bc1378ece7223f6110b6430ff272d488d958eb7"
+    },
+    {
+     "path": "element\\data\\tasks.data30",
+     "sha256": "63ac0e10eb597413e9ff6dbc52f235d45e640219a75a0c1684e3fbc5bba8ca25"
+    },
+    {
+     "path": "element\\data\\tasks.data31",
+     "sha256": "1eb99f72c22783d3e56e47d7ffb94f7e7cc922a3afef71fd32b836c233f28b36"
+    },
+    {
+     "path": "element\\data\\tasks.data32",
+     "sha256": "649d56b1abdbf38d081a2b7d334882a2a186eeb1b754b3b02b8cab2ecb63993d"
+    },
+    {
+     "path": "element\\data\\tasks.data33",
+     "sha256": "debeb6805637cbbf365543ba7d238af735647769b0a30cf9a487ca95086f7d76"
+    },
+    {
+     "path": "element\\data\\tasks.data34",
+     "sha256": "bfae2a60f40c347a2974a40fc2acaa03065a53c4c87c2b6a600e45087014faae"
+    },
+    {
+     "path": "element\\data\\tasks.data35",
+     "sha256": "b0253f5b7e0cabea000a32b1e06a2a8f8e0f42e3cebdfca728a1e3f58e1ed95d"
+    },
+    {
+     "path": "element\\data\\tasks.data36",
+     "sha256": "a3a8ac7b38bc35a3660cd3c886d5b0da240f3a0e2524ced20924e83efe2af97b"
+    },
+    {
+     "path": "element\\data\\tasks.data37",
+     "sha256": "e7af2ff12f57615e1a3349bb52c3587ef9d9799f2539bb6d1c0bc9e288503559"
+    },
+    {
+     "path": "element\\data\\tasks.data38",
+     "sha256": "8fdce8c14a8e27a802ec9c5f031d7aae08c795c40d805cacfbf1c04a7b32db2c"
+    },
+    {
+     "path": "element\\data\\tasks.data39",
+     "sha256": "34727afdda8a153d45b1018b6544e5d057868d81eff46b399aab8cd946c212b8"
+    },
+    {
+     "path": "element\\data\\tasks.data4",
+     "sha256": "183357979a46527e70950df6ce715de9bb21142c5be135befb711318bed2a198"
+    },
+    {
+     "path": "element\\data\\tasks.data40",
+     "sha256": "9d3744eac57f6becc7f130e0e3178b5417d6bc94c2353971eaa4920efa66285a"
+    },
+    {
+     "path": "element\\data\\tasks.data41",
+     "sha256": "32aff484ce72a6d79ee0f2fa61021985fd8b2b66a3b111628a94a8b4af22653b"
+    },
+    {
+     "path": "element\\data\\tasks.data42",
+     "sha256": "50e3cb1c2bd56eb1f6673a06586b48cf733e5df3032965a460eca86994a9ddde"
+    },
+    {
+     "path": "element\\data\\tasks.data43",
+     "sha256": "0474b06a02ed77ea07962ef1a9e3601e5523167f221e82ee39940600b162e322"
+    },
+    {
+     "path": "element\\data\\tasks.data44",
+     "sha256": "0d67644f9fa33cb7eb6e08426246858633da72313ba0b14af757285fe17bde49"
+    },
+    {
+     "path": "element\\data\\tasks.data45",
+     "sha256": "c77565aaf3ddc697416f2c595b6c507d6a3a068d88565f77ec4643aa74f05916"
+    },
+    {
+     "path": "element\\data\\tasks.data46",
+     "sha256": "bcda0bc551f8cd35a952dd0261d85737c3bb5b7ba6ab06eeb132402fc9c341b0"
+    },
+    {
+     "path": "element\\data\\tasks.data47",
+     "sha256": "3286c95a5c62f843dd951b6d30abcf5c54ed8709f87444802b794168bbc4b3ae"
+    },
+    {
+     "path": "element\\data\\tasks.data48",
+     "sha256": "44839afe3251c7da951e4488171b7a26c58614e022e768f719ef4ad657a4c079"
+    },
+    {
+     "path": "element\\data\\tasks.data49",
+     "sha256": "e77efd6afbb419afa49d8f3c938a5213b6b0f546499439e3dcbe211b244d3751"
+    },
+    {
+     "path": "element\\data\\tasks.data5",
+     "sha256": "b40d733a335df2403831bb24221af38f70a6f8a7050508bd569e68905a49c814"
+    },
+    {
+     "path": "element\\data\\tasks.data50",
+     "sha256": "ee2c0e670b61527000ad9884b30be917e73fc507177f1056a533e7d065020293"
+    },
+    {
+     "path": "element\\data\\tasks.data51",
+     "sha256": "4326485e4c8da3858f72d8bac055677ffaa0b5229f67d11a610119df836cd644"
+    },
+    {
+     "path": "element\\data\\tasks.data52",
+     "sha256": "902202ff525625f7db44c63209861037ac8c65f5d60d2ad6344c7113ef83fcac"
+    },
+    {
+     "path": "element\\data\\tasks.data53",
+     "sha256": "ad50874d36c7057821713561846a345f8cc3ebb0a7e6452fdfd4491bbe069db4"
+    },
+    {
+     "path": "element\\data\\tasks.data54",
+     "sha256": "ef2c7372bcd6336ba566e360284c947aae5242ffce9edb2320dfae6bbaf10e73"
+    },
+    {
+     "path": "element\\data\\tasks.data55",
+     "sha256": "f6fcedc9e70bc3beec5348dca222c93d062b35b97ee00fd8ca4c09556fa41bb0"
+    },
+    {
+     "path": "element\\data\\tasks.data56",
+     "sha256": "512dd1a9630a21901c47b641908afedfc390d516e4441eab61dbff29777c4f67"
+    },
+    {
+     "path": "element\\data\\tasks.data57",
+     "sha256": "86bf1bfeed6ea09b26c1667114ca7c9d325adf1f9e9bc306d7fb66f6f6e3715e"
+    },
+    {
+     "path": "element\\data\\tasks.data58",
+     "sha256": "2efad354977785a9c0ee10133bfaacd5f0b9981d1f6f49f3b1e3ac0392e0d351"
+    },
+    {
+     "path": "element\\data\\tasks.data59",
+     "sha256": "794147f15a8c6eb8fecbef085a5b6e1808a2b2072fbaafbadb5caca45bcb6b7d"
+    },
+    {
+     "path": "element\\data\\tasks.data6",
+     "sha256": "8f4b1804343583b4e7fb31a42b86d0d3de3d82369a297cf91e7ee92857a6b245"
+    },
+    {
+     "path": "element\\data\\tasks.data60",
+     "sha256": "e10d4f7058dd4cafe49f42e3177e0e1d15f850b9ff2dc9a348c7af7960d6cdf4"
+    },
+    {
+     "path": "element\\data\\tasks.data61",
+     "sha256": "92393594e1c193d74173157123ec089aa1623b0784eab3f0c7be23020163e7ff"
+    },
+    {
+     "path": "element\\data\\tasks.data62",
+     "sha256": "7589a11952b6272ea29ed6f696d6c541b05bd553da43174aeab0a9582178b80b"
+    },
+    {
+     "path": "element\\data\\tasks.data63",
+     "sha256": "1d997aee4d10851c83e102942d67fbc7ae58d1818ffe8f366fabb61ff65a3b16"
+    },
+    {
+     "path": "element\\data\\tasks.data64",
+     "sha256": "b857483010a6ddf1c61b5f3743e7a6421bc61b60139cf132be4175a9c4887339"
+    },
+    {
+     "path": "element\\data\\tasks.data65",
+     "sha256": "62d82fe97a561db17d9e1ef0d96d396335b164e9f3266be87e3943834dbfe904"
+    },
+    {
+     "path": "element\\data\\tasks.data66",
+     "sha256": "cd6ceabdb66f14978408f6ab1e2288fe172fbe780a544c2628db5959137a4c9a"
+    },
+    {
+     "path": "element\\data\\tasks.data67",
+     "sha256": "bb89dc0b2b9fe8e9514dca10d9ca298af0ad8b1cefb29316ade0c7f0c160a55d"
+    },
+    {
+     "path": "element\\data\\tasks.data68",
+     "sha256": "2e82e7cc850b2a387543c51c047f9acdbd485cbd76ff8e002530cb8e11c15818"
+    },
+    {
+     "path": "element\\data\\tasks.data69",
+     "sha256": "01d23bba87b40d605981921cbefdc5f6ae2bc218ad39bae4e6b03288ed6d976f"
+    },
+    {
+     "path": "element\\data\\tasks.data7",
+     "sha256": "3dba998596ad536556ab426d8056cc07d4796f5d4beb04bb2105bf7d83316d1e"
+    },
+    {
+     "path": "element\\data\\tasks.data70",
+     "sha256": "d57bbaf0ac35146804a65e3d923639976c75ac0b044c9715dc42a90e9722a933"
+    },
+    {
+     "path": "element\\data\\tasks.data71",
+     "sha256": "42ee55326eb5f8176226bbeb33087683b5b273d76eca615295da447abd916509"
+    },
+    {
+     "path": "element\\data\\tasks.data72",
+     "sha256": "f59e7c7fc9023fe847e83c7ca5074a065c870aec5d9356238517db8565c19fa9"
+    },
+    {
+     "path": "element\\data\\tasks.data73",
+     "sha256": "2f6ed6a7da79f602f286c3494aa286f94f9f06611a094f97191aa8bed5293096"
+    },
+    {
+     "path": "element\\data\\tasks.data74",
+     "sha256": "a486e3715782d9ac4dbc0867eceb46154266096975e4f66a3a268d3d61a4a973"
+    },
+    {
+     "path": "element\\data\\tasks.data75",
+     "sha256": "0610b11dfaadee27f98289f8e710ba4722eaf0a06514404994a2150b90693261"
+    },
+    {
+     "path": "element\\data\\tasks.data76",
+     "sha256": "273300415d42571fd82faa464ef50a9bbd38705552a599987c9b4b4ef0a5b329"
+    },
+    {
+     "path": "element\\data\\tasks.data77",
+     "sha256": "867886cc98be94b07eb3fcff3ec9cc24f4f14b78ac0eb9caed1d2c0146e0b8c2"
+    },
+    {
+     "path": "element\\data\\tasks.data78",
+     "sha256": "3384bf6c875408fa88381af0f1f4e9a269d4eab4074d8e7587e17f57222bfea6"
+    },
+    {
+     "path": "element\\data\\tasks.data79",
+     "sha256": "368c030d6e252b49e53c0b1f6883c3e562a33639d4179698f0bca89517551f56"
+    },
+    {
+     "path": "element\\data\\tasks.data8",
+     "sha256": "bc20587018ff52fdbe5192b1e4cd2c6bb981c7d4a36fec10b196fb984f16c0a8"
+    },
+    {
+     "path": "element\\data\\tasks.data80",
+     "sha256": "37e3ed413e15f928f323969531856624a3df12bf6948404bc9b1d42ebcce3e11"
+    },
+    {
+     "path": "element\\data\\tasks.data81",
+     "sha256": "46bfce14c51139332a6cfc49a98501b2f127decaef2cf144387b5070f3173a4e"
+    },
+    {
+     "path": "element\\data\\tasks.data82",
+     "sha256": "c6ef9baa9a000d39086a5b36456732640fe75ece5ba1faae2fc9bd8f09cf1ca6"
+    },
+    {
+     "path": "element\\data\\tasks.data83",
+     "sha256": "b0974a5b0bc6ddb6e55e5c14908a0ce24cdaf57362483eb1f9cc6256afb6bd01"
+    },
+    {
+     "path": "element\\data\\tasks.data84",
+     "sha256": "46b3ca326b93b6bae135d196322ad9de892fef25dad9f923673570beebc4d59e"
+    },
+    {
+     "path": "element\\data\\tasks.data85",
+     "sha256": "9d585a8d5cc5d75f70d112b29e8e640a89149aff9275037a1d57320a2a01d8c1"
+    },
+    {
+     "path": "element\\data\\tasks.data86",
+     "sha256": "f3e944b90d1596c593841196546819e83c284038a2f5fc6472c5e8e56e2631f1"
+    },
+    {
+     "path": "element\\data\\tasks.data87",
+     "sha256": "b274df141dfaba627e9530cd2883eaa53aa80e1db4a11413c3e0624bcff269ad"
+    },
+    {
+     "path": "element\\data\\tasks.data88",
+     "sha256": "6021c914cd1dc86ad76b830c66a3bfb02162b6ed16ad8632879cdcb2c2ac7d09"
+    },
+    {
+     "path": "element\\data\\tasks.data89",
+     "sha256": "441aa02b5ed328e83ce1680d4ff34d9d9b236005c1015fe1d3df3a25433fdb74"
+    },
+    {
+     "path": "element\\data\\tasks.data9",
+     "sha256": "df9e69a9e01bb2a448c9e731c2979817916d6cc1676a00234fcfab5734ef038d"
+    },
+    {
+     "path": "element\\data\\tasks.data90",
+     "sha256": "7b317b18a4acd2baf2bba4b40c8805fca014b603c3a4e21e1de5deeaa12a6ac7"
+    },
+    {
+     "path": "element\\data\\tasks.data91",
+     "sha256": "f5f6c0f008c1b6e5f552b16fc0b4c7e4581e72b56e4506f2e6c5f1f09ba6afd7"
+    },
+    {
+     "path": "element\\data\\tasks.data92",
+     "sha256": "ddac7b04e6456d4fa174c78caa48a1e19dae34e4b5db374f302ddfbdf9e61bac"
+    },
+    {
+     "path": "element\\data\\tasks.data93",
+     "sha256": "9054415f9c9ae085b6ddb16f15b512157cf20a8743b6b738d2af5ef5310599ba"
+    },
+    {
+     "path": "element\\data\\tasks.data94",
+     "sha256": "c83f7357ec34ff2837506d97249d1c94ac2c54a0522cb62c70aea5d5e2178dd7"
+    },
+    {
+     "path": "element\\data\\tasks.data95",
+     "sha256": "06d33a03cde9bc43cae7ae5be899822e5555a8cc24c071146c7c21571ff05cf9"
+    },
+    {
+     "path": "element\\data\\tasks.data96",
+     "sha256": "a1ce7a49123b020371db0627af8bd000c2106e733eefd91bc9e967e11adb5fdc"
+    },
+    {
+     "path": "element\\data\\tasks.data97",
+     "sha256": "35a81035fd7079cb2da29653151a9a1aec8e1ab95917eacb57a3bec8a53c8d73"
+    },
+    {
+     "path": "element\\data\\tasks.data98",
+     "sha256": "b7a9514cae018058c685fa293b24a7bcbbeaae2a61e27c05531a223e4f421504"
+    },
+    {
+     "path": "element\\data\\tasks.data99",
+     "sha256": "64840c28b076d8bc9a8993c7942ffeba1494ac2a7168df8ad3555503bba3ce40"
+    },
+    {
+     "path": "element\\data\\text.data",
+     "sha256": "e8021931b41d8cf0c5a92044480138f8729ccb395f2d1edf7cce24f8eb15cd6b"
+    }
+   ]
+  },
+  {
+   "name": "maps.zip",
+   "parts": [
+    {
+     "name": "maps.zip.001",
+     "size": 456295
+    }
+   ],
+   "files": [
+    {
+     "path": "element\\maps\\b1\\precinct.clt",
+     "sha256": "2c2c7af23e5eb5dcfbae03ee2c93d149848f5ef858e3239cdfd1a336e3b7658e"
+    },
+    {
+     "path": "element\\maps\\b10\\precinct.clt",
+     "sha256": "1192711503aa54916b119b1d12128f740f617d6c2e7b81f43e8ed01af194b916"
+    },
+    {
+     "path": "element\\maps\\b2\\precinct.clt",
+     "sha256": "5a0b680ec2005ff500956eaa2fac04d2825eb2a2bc61c84b52840fe21d29f1f0"
+    },
+    {
+     "path": "element\\maps\\b3\\precinct.clt",
+     "sha256": "3e81b05064a1c1eb5157a0edf080851b4d021863ccbbc32ef29735e218e41d26"
+    },
+    {
+     "path": "element\\maps\\b4\\precinct.clt",
+     "sha256": "95fb5777848b790fe0b0189ab4e5e68890960b81269d6930c06ead016a6d0eed"
+    },
+    {
+     "path": "element\\maps\\b5\\precinct.clt",
+     "sha256": "137fa90045a2bd61b8cc296f23c1d3b72a57938f1265c7e1ae405a71c523a8a0"
+    },
+    {
+     "path": "element\\maps\\b6\\precinct.clt",
+     "sha256": "9f29d0d847ba6e5b3ab7570c2249584d938c88edbf549a4d3edb20edb17140d1"
+    },
+    {
+     "path": "element\\maps\\b65\\precinct.clt",
+     "sha256": "8689cd5e77cd70fac82929569e8d4647dbfcea22ccd39192cb76a74f7aaf6bd8"
+    },
+    {
+     "path": "element\\maps\\b7\\precinct.clt",
+     "sha256": "3a234f00acb3fcf297dce3f69c1b09c45a580fa70208b81da2dd48d04317c6dd"
+    },
+    {
+     "path": "element\\maps\\b8\\precinct.clt",
+     "sha256": "479e3e08652f74f558e04f486e8974c91d59e926ed89a9028881da5c7eb8fb03"
+    },
+    {
+     "path": "element\\maps\\b9\\precinct.clt",
+     "sha256": "61e9b7119af31f1005a21a659d1af6372baae39ba2d2af0d5992ca8ced8d2277"
+    },
+    {
+     "path": "element\\maps\\c1\\precinct.clt",
+     "sha256": "5ecb97ef0a52c1ae3ac9156ce15ee32fae14ee65718718aa6668f4cb69bec815"
+    },
+    {
+     "path": "element\\maps\\c2\\precinct.clt",
+     "sha256": "b685d738ed18928c82bf536aa57e20da91d729ee657618027ee0cdf6013fefb4"
+    },
+    {
+     "path": "element\\maps\\c3\\precinct.clt",
+     "sha256": "1fa092c98385da316e86dbc846936aecd3fb5513cdef11569e0c8816b3a74f03"
+    },
+    {
+     "path": "element\\maps\\c4\\precinct.clt",
+     "sha256": "013b0ce9bf0883e0c564583de337bd8d8e4a5eb501285ce9c64f82dadb210c1d"
+    },
+    {
+     "path": "element\\maps\\c5\\precinct.clt",
+     "sha256": "658512d2203121d17a0c41251a418e20b50dff7859fcd77209e19147e2223d6b"
+    },
+    {
+     "path": "element\\maps\\c6\\precinct.clt",
+     "sha256": "3a8117bc861c29f800372aed7dc23f31d6f486e8966694ab68e76a9d4f8d485e"
+    },
+    {
+     "path": "element\\maps\\c7\\precinct.clt",
+     "sha256": "1f7c9bc4e3b6c061a850f0f76e0af741d8b22e9a7c4ab238aebed16141a2ca88"
+    },
+    {
+     "path": "element\\maps\\d1\\precinct.clt",
+     "sha256": "14f181516335955dbd48e2cdd866c733a2961340573ba6d2ee9d090ddfb4d9ce"
+    },
+    {
+     "path": "element\\maps\\d18\\precinct.clt",
+     "sha256": "6c6b93f8d578e676918bb653ef2ebe528dc2a992c6c3db306b19d46bc6b9f694"
+    },
+    {
+     "path": "element\\maps\\d2\\precinct.clt",
+     "sha256": "872403e1b7074471bc39d44e60b162a677abc3353c5c79a11732209fac6afd91"
+    },
+    {
+     "path": "element\\maps\\d3\\precinct.clt",
+     "sha256": "fa253dfd5c788292231bbee1a0892109e1aaee1cbaf5010dadbc3c801b9efa26"
+    },
+    {
+     "path": "element\\maps\\d4\\precinct.clt",
+     "sha256": "5a4f4c8271a45830af777dae3d4f4c34fd64ea221ff1aaded9a36e3871d8d15e"
+    },
+    {
+     "path": "element\\maps\\d5\\precinct.clt",
+     "sha256": "353260b0c6f7035fce79ed6dabd53a43494cc5d61c39d0ec0231008f76f626b9"
+    },
+    {
+     "path": "element\\maps\\d6\\precinct.clt",
+     "sha256": "ffb964ac90411e83a5a62d0e4ff5dbc33a880969f95547af0564a19a46767e84"
+    },
+    {
+     "path": "element\\maps\\d7\\precinct.clt",
+     "sha256": "029fd85c2f76cf5f1f8eabd51ddda82de0d9c34b033d3e732aacdc197f79aa45"
+    },
+    {
+     "path": "element\\maps\\d8\\precinct.clt",
+     "sha256": "f13e0e5afd012ba1f2f223c334ed2dc42e1617fe2cb312e1b02a4dc3ff8da9db"
+    },
+    {
+     "path": "element\\maps\\linshi\\precinct.clt",
+     "sha256": "a7f64ba4b85a36a60baf1620a10491e76d0f0cc995b7c90266a703a0c03dbb31"
+    },
+    {
+     "path": "element\\maps\\linshi01\\precinct.clt",
+     "sha256": "f31af74644815844ba46849c150d04fefc47265f24748306ddb5352454aac45a"
+    },
+    {
+     "path": "element\\maps\\linshi02\\precinct.clt",
+     "sha256": "07038c623f929d3514dc3504ccb06c393fda4f8d948b21fc5aad4d9cded7f10a"
+    },
+    {
+     "path": "element\\maps\\z04\\precinct.clt",
+     "sha256": "b482be69c633e87d90d3c6717fced1ec89bcc38f6a763d9e167dc0d66dd79d76"
+    },
+    {
+     "path": "element\\maps\\z1\\precinct.clt",
+     "sha256": "55406cc144c46132b7b51ef08af5df95bc70b678e0fabe8a68ce292fbcc0f901"
+    },
+    {
+     "path": "element\\maps\\z10\\precinct.clt",
+     "sha256": "c3df805a6438a7a35a7baabc47e868941980765c55f436a59ff9e1a831de36e4"
+    },
+    {
+     "path": "element\\maps\\z11\\precinct.clt",
+     "sha256": "c3df805a6438a7a35a7baabc47e868941980765c55f436a59ff9e1a831de36e4"
+    },
+    {
+     "path": "element\\maps\\z12\\precinct.clt",
+     "sha256": "ce459e21ca9af73e222427eea4422cdea2748c7e00d50e3a514cddfc8e9dc812"
+    },
+    {
+     "path": "element\\maps\\z13\\precinct.clt",
+     "sha256": "d5f112535627fc857e544795af50cd1264923f24eb5b145b9d85342b72b289e9"
+    },
+    {
+     "path": "element\\maps\\z14\\precinct.clt",
+     "sha256": "80dc4fe1dc01f2cc325c8b720a6cf5fb6225df9295297fcd6cf8a98e4be93fdf"
+    },
+    {
+     "path": "element\\maps\\z15\\precinct.clt",
+     "sha256": "c43346bc79ce334dda732f6b0101a83277f7b0221060ddb4feaeff1ee3bc3bac"
+    },
+    {
+     "path": "element\\maps\\z16\\precinct.clt",
+     "sha256": "736a6c88e1ba75ce532e2766abd11613adbc6b64cf177d59cec3cb1198f40c57"
+    },
+    {
+     "path": "element\\maps\\z17\\precinct.clt",
+     "sha256": "6680fee28d1a6a52451e009d870cc093f63b0ec407e28290ca45f23e30c38d7c"
+    },
+    {
+     "path": "element\\maps\\z18\\precinct.clt",
+     "sha256": "0a08d7eadd3cd3822f6b74e474d9a18743233fd512a7676060d8ee30028afae5"
+    },
+    {
+     "path": "element\\maps\\z19\\precinct.clt",
+     "sha256": "d90ee9e9714f3a161f85072f268b153ddbf7b8a91c6fd20eb7e8f1acb69c6443"
+    },
+    {
+     "path": "element\\maps\\z2\\precinct.clt",
+     "sha256": "5b626e315e146268100b9d15abb67f5ef8a1de2e8d32a3466d1c6ff4be2c0af4"
+    },
+    {
+     "path": "element\\maps\\z20\\precinct.clt",
+     "sha256": "40d054eee93a352fe73b58af96f0c8b2d3f4628e5f5a50262639f0b098764860"
+    },
+    {
+     "path": "element\\maps\\z21\\precinct.clt",
+     "sha256": "4831dfa1b00b9a8e9c0e8a6a3ae08eed0ae1aec9523a84dda24a61e3f53ff791"
+    },
+    {
+     "path": "element\\maps\\z22\\precinct.clt",
+     "sha256": "32ffb86a6b7ca24b7dfa9eed000e66c14e5aa7f4aea5a77b6b5489402195415f"
+    },
+    {
+     "path": "element\\maps\\z23\\precinct.clt",
+     "sha256": "e94aa4060b10bda7306c995f4622132a3d7199e2b746f286ab5e749541b9fcfd"
+    },
+    {
+     "path": "element\\maps\\z24\\precinct.clt",
+     "sha256": "e810b63ee2fed1fcf1218a73fa1ba6be3a0c73743438df02809a97ddaa58c54f"
+    },
+    {
+     "path": "element\\maps\\z27\\precinct.clt",
+     "sha256": "09cc432e400271c05662d5e4b44b0fb3801fe7bb48e8eeec0a45ebabc8ceeb43"
+    },
+    {
+     "path": "element\\maps\\z28\\precinct.clt",
+     "sha256": "15e10264a655db604c4c7f46a2742e05f770272cd0f3fe00c074a8bd4880c611"
+    },
+    {
+     "path": "element\\maps\\z29\\precinct.clt",
+     "sha256": "436da5afbc9c9b72dc84e62e19c1b22dbe7cc31c26829521ca90808d5d14ba69"
+    },
+    {
+     "path": "element\\maps\\z3\\precinct.clt",
+     "sha256": "a4f65215abe7a8288e3d89893944bd16a2c40b355df239325d8f37a23ba57d4a"
+    },
+    {
+     "path": "element\\maps\\z30\\precinct.clt",
+     "sha256": "6a88e04c5ba67693ff46d962e9b9163a7b2e4551ac8e65dfb81e00251c66cae8"
+    },
+    {
+     "path": "element\\maps\\z31\\precinct.clt",
+     "sha256": "d9183fb7e59ae27feea8f099d713a3b66d9ee8d4b0f2185d93822f6bed85a0bf"
+    },
+    {
+     "path": "element\\maps\\z33\\precinct.clt",
+     "sha256": "72708f0144d396a270c26b072cc74639c253b28707887db4e6ea9b2f6233740b"
+    },
+    {
+     "path": "element\\maps\\z34\\precinct.clt",
+     "sha256": "442ff3f7413f4a37371e686d04bdafd9d67e5b7bdcb6493b922ee352de7c049c"
+    },
+    {
+     "path": "element\\maps\\z35\\precinct.clt",
+     "sha256": "c32c0ee1f02c005c2e0bbedc24b674607c63425977533825dcabd074aec8891a"
+    },
+    {
+     "path": "element\\maps\\z36\\precinct.clt",
+     "sha256": "99ed7362cf856438c609420c198a14e6a1f62c3d9383caa7baa3fb33dcb304c9"
+    },
+    {
+     "path": "element\\maps\\z38\\precinct.clt",
+     "sha256": "50dfaf44a804d39bace465af120934d604dbd772934d6ddfe972dac1924890f9"
+    },
+    {
+     "path": "element\\maps\\z39\\precinct.clt",
+     "sha256": "dc1bf93baa99cb4e5bdc6af1f75da9a2f48e40ba13a8ccc08f0709636b5136e4"
+    },
+    {
+     "path": "element\\maps\\z4\\precinct.clt",
+     "sha256": "9c05db0023114acb1bca89835be820b311f29a70be715f5b0c67e4efeccb0cf9"
+    },
+    {
+     "path": "element\\maps\\z40\\precinct.clt",
+     "sha256": "1518774bba8cca4b8baa14df8e5de61883e77a5ee58a828b73a2996fd9e27d71"
+    },
+    {
+     "path": "element\\maps\\z41\\precinct.clt",
+     "sha256": "f449ee5deada16630601fcc763e7f3ef09babe173ec58c7fb9e60ed3685967a7"
+    },
+    {
+     "path": "element\\maps\\z43\\precinct.clt",
+     "sha256": "02a42a3d1bdc29e805b5a666350831236aaeb534564dd41d1958826e3fbcb5a4"
+    },
+    {
+     "path": "element\\maps\\z44\\precinct.clt",
+     "sha256": "9b52baad66a4dee61809829dd7693f4c04f31eaa2a76dfbdf4ddca4cc24d8a38"
+    },
+    {
+     "path": "element\\maps\\z45\\precinct.clt",
+     "sha256": "173953fdc4f2cb5166a0b296e1cdbd20fe73d0605531447aeabcb5ac7c9015ee"
+    },
+    {
+     "path": "element\\maps\\z46\\precinct.clt",
+     "sha256": "3849b07864217d6ecea3eceedb6eb14be0cbf0934ff2311408e555ac694bb12d"
+    },
+    {
+     "path": "element\\maps\\z47\\precinct.clt",
+     "sha256": "ee183ddcac7be67953836b264a98dab0af7d07ec52d51f01102defdb860b4020"
+    },
+    {
+     "path": "element\\maps\\z49\\precinct.clt",
+     "sha256": "4a2df2aff168893282e819ee53d00f414862f634ae690883614195b3de1335be"
+    },
+    {
+     "path": "element\\maps\\z5\\precinct.clt",
+     "sha256": "bf623cac8313a59b85df77c8ea92bf770919ec5a0467488edd8ed60eac51054e"
+    },
+    {
+     "path": "element\\maps\\z50\\precinct.clt",
+     "sha256": "e1c56f00fffe2f0045a6aeaf46d9960a3db53b6b5663abd913b98118264e019e"
+    },
+    {
+     "path": "element\\maps\\z51\\precinct.clt",
+     "sha256": "b9dcd8be6d664e9e6da1bd347007199af507c411683b477a7aed0bde330c4c23"
+    },
+    {
+     "path": "element\\maps\\z53\\precinct.clt",
+     "sha256": "e9b8a12ce823b89c77406b4fbd525e857e7a382e5ce3c5066d2ee2224de6e2f5"
+    },
+    {
+     "path": "element\\maps\\z54\\precinct.clt",
+     "sha256": "651cc0c6b17d6959c30b96eb87c9abd6aa21337f9e6b86a97ab88fd1fe14fd17"
+    },
+    {
+     "path": "element\\maps\\z55\\precinct.clt",
+     "sha256": "272dcb6094a53b60cace563af0129ba5ec1611b350241f5eb4585498b611e4bc"
+    },
+    {
+     "path": "element\\maps\\z6\\precinct.clt",
+     "sha256": "3c39eb94ab8d707e53886a931e567583ca8b50e687d769bba2c67bfde410150f"
+    },
+    {
+     "path": "element\\maps\\z61\\precinct.clt",
+     "sha256": "e905a5103f7c18d3f09a74feb6c19510a7e59bbfa6e98b48f7dfc2e678a7fa33"
+    },
+    {
+     "path": "element\\maps\\z64\\precinct.clt",
+     "sha256": "79b9f78e6e52bd9f7265c33350cbda88460bcdb03f56719dc080702dcd548952"
+    },
+    {
+     "path": "element\\maps\\z7\\precinct.clt",
+     "sha256": "5260419ed5902c74d744412186bc53471fe9a77c3f537fe8af80ad7ef222549b"
+    },
+    {
+     "path": "element\\maps\\z70\\precinct.clt",
+     "sha256": "daf9a38e19d641e9efbc66fc2660d7f2ac4eda3dcf99b8abf6741929d3fbb8e0"
+    },
+    {
+     "path": "element\\maps\\z77\\precinct.clt",
+     "sha256": "ee45738790f35f8337c6bdf9ee9365528a50388de40ad6acdda5e11818d4e34f"
+    },
+    {
+     "path": "element\\maps\\z8\\precinct.clt",
+     "sha256": "ae64f78357255a671c637e62e06aff66890ac5bab8c1e5faab9cc03eed8f1475"
+    },
+    {
+     "path": "element\\maps\\z81\\precinct.clt",
+     "sha256": "2d0f40f72e9a726794d699453c5e81f82e81205da9e127e51ad97835cf4828c6"
+    },
+    {
+     "path": "element\\maps\\z9\\precinct.clt",
+     "sha256": "412cfec2f5dbb7cc750671ed5ebeff169a605fcfb060863851bee4266dcde788"
+    }
+   ]
+  },
+  {
+   "name": "scripts.zip",
+   "parts": [
+    {
+     "name": "scripts.zip.001",
+     "size": 21599
+    }
+   ],
+   "files": [
+    {
+     "path": "manifest.json",
+     "sha256": "05cf48e12fa66d4bf458de2d555318b38a3978423ac35252120bcc64145e3740"
+    }
+   ]
+  }
+ ]
+}
